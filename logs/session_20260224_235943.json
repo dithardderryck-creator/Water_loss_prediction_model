@@ -1,0 +1,21 @@
+{
+  "start_time": "2026-02-24 23:57:36.773175",
+  "end_time": "2026-02-24 23:59:43.576750",
+  "total_samples": 5,
+  "final_quality": "insufficient",
+  "final_mae": 0.001,
+  "final_rmse": 0.001,
+  "best_checkpoint": "models/checkpoint_final_20260224_235943.json",
+  "data_storage": {
+    "session_id": "20260224_235736",
+    "data_dir": "data/20260224_235736",
+    "files": {
+      "raw_data": "data/20260224_235736/raw_sensor_data.csv",
+      "training": "data/20260224_235736/training_data.csv",
+      "predictions": "data/20260224_235736/predictions.csv"
+    },
+    "raw_readings": 8,
+    "training_events": 1,
+    "predictions": 5
+  }
+}

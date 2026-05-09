@@ -1,0 +1,10 @@
+2026-05-08 15:18:07,209 - __main__ - INFO - Starting DEMO with mock sensors
+2026-05-08 15:18:07,209 - __main__ - INFO - This mode simulates Arduino readings and temperature data
+
+2026-05-08 15:18:07,209 - __main__ - INFO - ============================================================
+2026-05-08 15:18:07,209 - __main__ - INFO - Initializing Water Loss Prediction System
+2026-05-08 15:18:07,209 - __main__ - INFO - ============================================================
+2026-05-08 15:18:07,210 - __main__ - INFO - 🧪 Using MOCK Arduino sensor (testing mode)
+2026-05-08 15:18:07,210 - __main__ - INFO - 🧪 Using MOCK temperature data (testing mode)
+2026-05-08 15:18:07,210 - temperature_fetcher - INFO - 🧪 Using MOCK Temperature Data Fetcher
+2026-05-08 15:18:07,210 - __main__ - INFO - 📦 Initializing Container Calibration System

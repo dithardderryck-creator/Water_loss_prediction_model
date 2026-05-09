@@ -1,0 +1,21 @@
+{
+  "container": {
+    "type": "plastic_pot",
+    "diameter_cm": 12,
+    "height_cm": 15,
+    "description": "Standard plastic pot in greenhouse"
+  },
+  "sensor": {
+    "type": "capacitive_moisture",
+    "depth_from_surface_cm": 3.5,
+    "depth_range_cm": [3, 4],
+    "description": "Sensor placed 3-4cm below soil surface"
+  },
+  "use_mock": false,
+  "location": {
+    "name": "Dar es Salaam, Tanzania",
+    "latitude": -6.8021,
+    "longitude": 39.2027
+  },
+  "notes": "IMPORTANT: Container size and sensor depth affect readings. If you change either, readings may need recalibration."
+}

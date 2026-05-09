@@ -1,0 +1,2 @@
+timestamp,vwc,temperature,humidity,solar_radiation,predicted_vwc_delta,error
+2026-02-24T23:39:15.985850,0.243891,30.00,68.50,107.20,0.000000,0.001000

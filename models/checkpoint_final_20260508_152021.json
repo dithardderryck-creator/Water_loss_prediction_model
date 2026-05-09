@@ -1,0 +1,59 @@
+{
+  "timestamp": "20260508_152021",
+  "checkpoint_type": "final",
+  "model_state": {
+    "alpha": 1.0,
+    "beta": 0.0,
+    "soil_type": "unknown",
+    "soil_specific_filters": {
+      "loam": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "alpha_variance": 0.1,
+        "beta_variance": 0.001,
+        "samples": 0,
+        "r_squared": 0.5
+      },
+      "sand": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "alpha_variance": 0.1,
+        "beta_variance": 0.001,
+        "samples": 0,
+        "r_squared": 0.5
+      },
+      "clay": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "alpha_variance": 0.1,
+        "beta_variance": 0.001,
+        "samples": 0,
+        "r_squared": 0.5
+      },
+      "red_soil": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "alpha_variance": 0.1,
+        "beta_variance": 0.001,
+        "samples": 0,
+        "r_squared": 0.5
+      },
+      "unknown": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "alpha_variance": 0.1,
+        "beta_variance": 0.001,
+        "samples": 0,
+        "r_squared": 0.5
+      }
+    }
+  },
+  "metrics": {
+    "training_samples": 0,
+    "mae": null,
+    "rmse": null,
+    "quality": "insufficient",
+    "elapsed_time": "0:00:09.992185",
+    "training_rate": 0
+  }
+}

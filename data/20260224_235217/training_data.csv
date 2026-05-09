@@ -1,0 +1,3 @@
+timestamp,batch_size,samples_trained,mae,rmse,quality,learning_rate
+2026-02-24T23:53:01.717095,5,5,0.001000,0.001000,insufficient,1.000000
+2026-02-24T23:54:00.483546,5,10,0.001000,0.001000,excellent,1.000000

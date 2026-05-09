@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Loss Prediction | Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand-block">
+                <div class="brand-icon">🌿</div>
+                <div>
+                    <h1>Water Loss Prediction</h1>
+                    <p>Live plant moisture monitoring and watering guidance.</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="btnStart" class="button button-primary" onclick="startMeasurements()">Start Monitoring</button>
+                <button id="btnStop" class="button button-secondary" onclick="stopMeasurements()">Stop</button>
+                <div class="status-pill offline" id="statusIndicator">Offline</div>
+            </div>
+        </header>
+
+        <section id="alertBox" class="alert alert-info">Press <strong>Start Monitoring</strong> to begin live data collection.</section>
+
+        <main class="main-grid">
+            <section class="overview-grid">
+                <article class="metric-card metric-card-large">
+                    <div class="metric-header">
+                        <span>Current Moisture</span>
+                        <span class="metric-label">Volumetric Water Content</span>
+                    </div>
+                    <div class="metric-body">
+                        <div id="moistureGauge" class="gauge-ring" style="--gauge-value:0; --gauge-color:#4CAF50;">
+                            <span id="moisturePercent">--%</span>
+                        </div>
+                        <div class="metric-value" id="moistureValue">-- VWC</div>
+                    </div>
+                </article>
+
+                <article class="metric-card">
+                    <div class="metric-header">
+                        <span>Water Loss</span>
+                        <span class="metric-label">Predicted per day</span>
+                    </div>
+                    <div class="metric-value-large" id="waterLossValue">-- ml/day</div>
+                    <div class="metric-bottom">
+                        <span>Until depletion</span>
+                        <strong id="daysToDeplete">-- days</strong>
+                    </div>
+                </article>
+
+                <article class="metric-card">
+                    <div class="metric-header">
+                        <span>Soil Identification</span>
+                        <span class="metric-label">Prediction confidence</span>
+                    </div>
+                    <div class="soil-badge">
+                        <span id="soilType">--</span>
+                        <span id="soilConfidence">--%</span>
+                    </div>
+                    <p class="soil-description" id="soilDesc">Start monitoring to identify soil type and confidence.</p>
+                </article>
+
+                <article class="metric-card">
+                    <div class="metric-header">
+                        <span>System Status</span>
+                        <span class="metric-label">Live environment</span>
+                    </div>
+                    <div class="status-grid">
+                        <div>
+                            <span class="status-title">Mode</span>
+                            <strong id="modeIndicator">Simulation</strong>
+                        </div>
+                        <div>
+                            <span class="status-title">Arduino</span>
+                            <strong id="arduinoStatus">Disconnected</strong>
+                        </div>
+                        <div>
+                            <span class="status-title">Last update</span>
+                            <strong id="lastUpdate">--:--</strong>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-card-header">
+                        <h2>Moisture Trend</h2>
+                        <span>Recent readings</span>
+                    </div>
+                    <canvas id="moistureChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-card-header">
+                        <h2>Water Loss Trend</h2>
+                        <span>Predicted daily loss</span>
+                    </div>
+                    <canvas id="waterLossChart"></canvas>
+                </div>
+            </section>
+
+            <section class="info-grid">
+                <article class="info-card">
+                    <h3>How it works</h3>
+                    <ul>
+                        <li>Live moisture readings from your sensor.</li>
+                        <li>Weather and soil data power the prediction.</li>
+                        <li>ML models forecast water loss and watering needs.</li>
+                        <li>Clear actions help you care for plants reliably.</li>
+                    </ul>
+                </article>
+                <article class="info-card">
+                    <h3>Configuration</h3>
+                    <div id="configDisplay" class="config-list"></div>
+                </article>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <span>Water Loss Prediction System • Port: 9000</span>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>
